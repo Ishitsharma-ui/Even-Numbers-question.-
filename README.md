@@ -20,3 +20,7 @@ public class EvenNumbers {
         sc.close();
     }
 }
+
+
+
+# Done only for my own practice 
